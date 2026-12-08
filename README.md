@@ -176,10 +176,10 @@ Zero tolerance for fraud, credential stuffing, or scraping protected data.
 ## Quick Links & Community
 
 <p>
-  <a href="https://dashboard.kaptra.ai/register?lang=en"><img src="https://img.shields.io/badge/Get_Started-FF5500?style=for-the-badge" alt="Get Started" /></a>
-  <a href="https://kaptra.ai/docs"><img src="https://img.shields.io/badge/Documentation-0F172A?style=for-the-badge" alt="Documentation" /></a>
-  <a href="https://dashboard.kaptra.ai/login?lang=en"><img src="https://img.shields.io/badge/Dashboard-1E293B?style=for-the-badge" alt="Dashboard" /></a>
-  <a href="https://discord.gg/3QYZgpDWYX"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://dashboard.kaptra.ai/register?lang=en"><img src="./assets/badge-get-started.svg" alt="Get Started" /></a>
+  <a href="https://kaptra.ai/docs"><img src="./assets/badge-documentation.svg" alt="Documentation" /></a>
+  <a href="https://dashboard.kaptra.ai/login?lang=en"><img src="./assets/badge-dashboard.svg" alt="Dashboard" /></a>
+  <a href="https://discord.gg/3QYZgpDWYX"><img src="./assets/badge-discord.svg" alt="Discord" /></a>
 </p>
 
 ## Contact Kaptra

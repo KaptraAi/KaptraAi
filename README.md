@@ -7,7 +7,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kaptra-banner-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/kaptra-banner-light.png" />
-    <img width="2172" height="724" alt="Kaptra" src="./assets/kaptra-banner-light.png" />
+    <img width="100%" alt="Kaptra" src="./assets/kaptra-banner-light.png" />
   </picture>
 </p>
 
@@ -130,7 +130,7 @@ Custom / in-house types: contact first. Same success-based billing after a lawfu
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kaptra-workflow-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/kaptra-workflow-light.png" />
-    <img width="2172" height="440" alt="Four steps to your first Kaptra result" src="./assets/kaptra-workflow-light.png" />
+    <img width="100%" alt="Four steps to your first Kaptra result" src="./assets/kaptra-workflow-light.png" />
   </picture>
 </p>
 
